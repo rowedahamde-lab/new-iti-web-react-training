@@ -1,0 +1,18 @@
+/* CSS Var Declaration */
+
+:root {
+    --main-color: rgb(181, 128, 255);
+    --secondary-color: rgb(220, 200, 255);
+    --text-color: #1a1a1a;
+    --font-size: 28px;
+}
+
+.demo {
+    color: var(--main-color);
+}
+
+.second {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-size: var(--font-size);
+}

@@ -1,0 +1,153 @@
+:root {
+    --primary-color: #1e73ff;
+    --secondary-color: #eaf3ff;
+    --text-color: #1a1a1a;
+    --white-color: #ffffff;
+    --card-radius: 15px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    min-height: 100vh;
+}
+
+.header {
+    background: var(--primary-color);
+    color: white;
+    width: 100%;
+    min-height: 15vh;
+    padding: 2em;
+    text-align: center;
+}
+
+.header h1,
+.footer p {
+    margin-bottom: 1rem;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1em;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.profile-card {
+    background-color: var(--white-color);
+    width: 80%;
+    max-width: 900px;
+    min-height: 500px;
+    margin: 5vh auto;
+    padding: 2rem;
+    border-radius: var(--card-radius);
+    text-align: center;
+
+    background-image: url("day 6/خلفيات قطط فخمه للجوال 4K.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll;
+}
+
+.profile-card > .profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#profile-name {
+    color: var(--primary-color);
+    margin: 1em 0;
+}
+
+p {
+    color: black;
+}
+
+.job-title {
+    color: var(--primary-color);
+}
+
+.profile-info {
+    --section-space: 1.5rem;
+
+    width: 90%;
+    margin: auto;
+}
+
+#about {
+    margin-top: var(--section-space);
+}
+
+.skills-list {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.skills-list li {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.7em 1em;
+    margin: 0.3em;
+    border-radius: 8px;
+    cursor: grab;
+}
+
+.contact-button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 1em 2em;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-button:hover {
+    background-color: #155dcc;
+}
+
+/* !important - used only once */
+.footer p {
+    color: white !important;
+}
+
+.overflow-box {
+    width: 70vw;
+    height: 100px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: white;
+    border: 2px solid var(--primary-color);
+    overflow: auto;
+    cursor: help;
+}
+
+.footer {
+    background: var(--primary-color);
+    color: white;
+    min-height: 10vh;
+    padding: 2em;
+    text-align: center;
+}
+
+.footer {
+    cursor: not-allowed;
+}
+
+.header {
+    background: var(--primary-color);
+}
